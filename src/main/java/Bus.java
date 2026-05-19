@@ -1,6 +1,6 @@
 
 public class Bus extends Vehicle {
-    public boolean isElectric;
+    private boolean isElectric;
     
     public Bus(){}
 
