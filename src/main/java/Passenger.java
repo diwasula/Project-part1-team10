@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 
 public class Passenger {
-    public String name;
+    private String name;
     private double balance;
     private ArrayList<TransitPass> transitPasses = new ArrayList<TransitPass>();
     private ArrayList<CreditCard> creditCard = new ArrayList<CreditCard>();
